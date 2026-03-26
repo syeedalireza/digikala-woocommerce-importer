@@ -1,0 +1,296 @@
+/**
+ * Admin Styles for Digikala Product Scraper
+ */
+
+.dps-admin-wrap {
+    margin: 20px 0;
+}
+
+.dps-header {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.dps-header h1 {
+    margin: 0 0 10px 0;
+    color: #23282d;
+}
+
+.dps-header p {
+    margin: 0;
+    color: #666;
+}
+
+.dps-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.dps-card h2 {
+    margin: 0 0 20px 0;
+    color: #23282d;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.dps-form-group {
+    margin-bottom: 20px;
+}
+
+.dps-form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.dps-form-group input[type="text"],
+.dps-form-group input[type="url"],
+.dps-form-group input[type="number"],
+.dps-form-group select,
+.dps-form-group textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.dps-form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.dps-button {
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.dps-button:hover {
+    background: #005a87;
+    color: #fff;
+}
+
+.dps-button.dps-button-primary {
+    background: #0073aa;
+}
+
+.dps-button.dps-button-success {
+    background: #46b450;
+}
+
+.dps-button.dps-button-warning {
+    background: #ffb900;
+}
+
+.dps-button.dps-button-danger {
+    background: #dc3232;
+}
+
+.dps-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.dps-progress {
+    margin: 20px 0;
+}
+
+.dps-progress-bar {
+    background: #f1f1f1;
+    border-radius: 4px;
+    height: 20px;
+    overflow: hidden;
+}
+
+.dps-progress-fill {
+    background: #0073aa;
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.dps-progress-text {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #666;
+}
+
+.dps-status {
+    padding: 15px;
+    border-radius: 4px;
+    margin: 20px 0;
+}
+
+.dps-status.dps-status-success {
+    background: #dff0d8;
+    border: 1px solid #d6e9c6;
+    color: #3c763d;
+}
+
+.dps-status.dps-status-error {
+    background: #f2dede;
+    border: 1px solid #ebccd1;
+    color: #a94442;
+}
+
+.dps-status.dps-status-warning {
+    background: #fcf8e3;
+    border: 1px solid #faebcc;
+    color: #8a6d3b;
+}
+
+.dps-status.dps-status-info {
+    background: #d9edf7;
+    border: 1px solid #bce8f1;
+    color: #31708f;
+}
+
+.dps-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.dps-stat-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+}
+
+.dps-stat-number {
+    font-size: 2em;
+    font-weight: bold;
+    color: #0073aa;
+    margin-bottom: 10px;
+}
+
+.dps-stat-label {
+    color: #666;
+    font-size: 14px;
+}
+
+.dps-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.dps-table th,
+.dps-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.dps-table th {
+    background: #f9f9f9;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.dps-table tr:hover {
+    background: #f9f9f9;
+}
+
+.dps-pagination {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.dps-pagination .page-numbers {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 2px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: #0073aa;
+    border-radius: 4px;
+}
+
+.dps-pagination .page-numbers.current {
+    background: #0073aa;
+    color: #fff;
+    border-color: #0073aa;
+}
+
+.dps-pagination .page-numbers:hover:not(.current) {
+    background: #f9f9f9;
+}
+
+.dps-loading {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: dps-spin 1s linear infinite;
+    margin-right: 8px;
+}
+
+@keyframes dps-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.dps-hidden {
+    display: none;
+}
+
+.dps-text-center {
+    text-align: center;
+}
+
+.dps-text-right {
+    text-align: right;
+}
+
+.dps-mb-0 {
+    margin-bottom: 0;
+}
+
+.dps-mt-20 {
+    margin-top: 20px;
+}
+
+.dps-mb-20 {
+    margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dps-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .dps-table {
+        font-size: 14px;
+    }
+    
+    .dps-table th,
+    .dps-table td {
+        padding: 8px;
+    }
+}
